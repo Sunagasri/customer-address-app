@@ -2,3 +2,7 @@
 "database/.gitkeep" 
 "client/build/" 
 ".env" 
+"node_modules/" 
+"database/.gitkeep" 
+"client/build/" 
+".env" 
